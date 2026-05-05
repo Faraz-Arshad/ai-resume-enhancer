@@ -1,0 +1,106 @@
+.pricing {
+  padding: 100px 0;
+  position: relative;
+  z-index: 2;
+}
+
+.header {
+  text-align: center;
+  margin-bottom: 4rem;
+}
+
+.header h2 {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+}
+
+.header p {
+  color: #a0a0a0;
+  font-size: 1.125rem;
+}
+
+.grid {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  flex-wrap: wrap;
+}
+
+.card {
+  padding: 3rem 2rem;
+  width: 100%;
+  max-width: 350px;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+}
+
+.pro {
+  border-color: var(--accent-primary);
+  box-shadow: 0 0 30px rgba(138, 43, 226, 0.1);
+  transform: scale(1.05);
+}
+
+.badge {
+  position: absolute;
+  top: -12px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: var(--accent-gradient);
+  color: white;
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-size: 0.75rem;
+  font-weight: bold;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+.card h3 {
+  font-size: 1.5rem;
+  margin-bottom: 1rem;
+}
+
+.price {
+  font-size: 3rem;
+  font-weight: 800;
+  margin-bottom: 2rem;
+}
+
+.price span {
+  font-size: 1.25rem;
+  color: #a0a0a0;
+  font-weight: 400;
+}
+
+.featuresList {
+  list-style: none;
+  margin-bottom: 2rem;
+  flex-grow: 1;
+}
+
+.featuresList li {
+  margin-bottom: 1rem;
+  color: #e0e0e0;
+}
+
+.disabled {
+  color: #555 !important;
+}
+
+.buttonOutline {
+  background: transparent !important;
+  border: 1px solid var(--accent-primary) !important;
+  color: white !important;
+}
+
+.buttonOutline:hover {
+  background: rgba(138, 43, 226, 0.1) !important;
+  animation: none !important;
+}
+
+@media (max-width: 768px) {
+  .pro {
+    transform: scale(1);
+  }
+}
